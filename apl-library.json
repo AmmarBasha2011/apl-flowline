@@ -1,0 +1,20 @@
+{
+  "name": "flowline",
+  "package": "fline",
+  "version": "1.0.0",
+  "title": "مكتبة flowline للغة APL",
+  "description": "مكتبة flowline للغة APL. كلمات عربية للغة APL تلف حزمة flowline.",
+  "entry": "flowline_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fline"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flowline"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flowline"
+}
