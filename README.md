@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة flowline للغة APL
 
 مكتبة flowline للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flowline`.
